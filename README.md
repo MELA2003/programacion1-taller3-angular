@@ -1,59 +1,82 @@
-# InventarioP1
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+# Taller 3 - CRUD completo en Angular y decoradores
 
-## Development server
+## Descripción
 
-To start a local development server, run:
+Aplicación web de inventario de productos desarrollada con Angular
 
-```bash
-ng serve
-```
+El proyecto permite administrar productos mediante operaciones CRUD
+(Crear, Leer, Actualizar y Eliminar), utilizando componentes,
+servicios, rutas, formularios y decoradores de Angular.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+La información se almacena en localStorage, por lo que los productos
+se conservan al actualizar la página.
 
-## Code scaffolding
+## Funcionalidades
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### CRUD de productos
 
-```bash
-ng generate component component-name
-```
+- Registrar nuevos productos.
+- Visualizar el listado de productos.
+- Consultar el detalle de cada producto.
+- Editar productos existentes.
+- Eliminar productos mediante confirmación.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Búsqueda y filtros
 
-```bash
-ng generate --help
-```
+- Buscar productos por nombre.
+- Filtrar productos por categoría.
+- Ordenar productos por precio de menor a mayor.
+- Ordenar productos por precio de mayor a menor.
 
-## Building
+### Validaciones
 
-To build the project run:
+- Verificar los campos obligatorios.
+- Impedir precios negativos o iguales a cero.
+- Impedir cantidades de stock negativas.
+- Evitar nombres de productos duplicados.
 
-```bash
-ng build
-```
+## Conceptos de Angular utilizados
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+- Componentes standalone.
+- Decorador @Component.
+- Decorador @Injectable.
+- Decorador @Input.
+- Decorador @Output.
+- Servicios e inyección de dependencias.
+- Enrutamiento con RouterLink.
+- Formularios reactivos y sus validaciones.
+- Enlace de datos con ngModel.
+- Directivas de control de flujo @if y @for.
 
-## Running unit tests
+## Instalación
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### 1. Clonar el repositorio
 
-```bash
-ng test
-```
+git clone URL_DEL_REPOSITORIO
 
-## Running end-to-end tests
+### 2. Ingresar al proyecto
 
-For end-to-end (e2e) testing, run:
+cd inventario-p1
 
-```bash
-ng e2e
-```
+### 3. Instalar las dependencias
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+npm install
 
-## Additional Resources
+### 4. Ejecutar la aplicación
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+ng serve --open
+
+### 5. Abrir en el navegador
+
+http://localhost:4200
+
+## Compilación
+
+Para comprobar que el proyecto compile correctamente:
+
+npm run build
+
+## Almacenamiento
+
+Los datos se almacenan en localStorage.
