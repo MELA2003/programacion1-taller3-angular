@@ -1,0 +1,36 @@
+
+<h2>Productos desde FastAPI</h2>
+
+<p>Total de productos: {{ productos().length }}</p>
+
+@if (cargando()) {
+  <p>Cargando productos...</p>
+}
+
+@if (error()) {
+  <p class="alerta">{{ error() }}</p>
+}
+
+@if (!cargando() && !error()) {
+
+  @for (producto of productos(); track producto.id) {
+
+    <div class="tarjeta">
+
+      <h3>{{ producto.nombre }}</h3>
+
+      <p>Categoría: {{ producto.categoria }}</p>
+
+      <p>Precio: ${{ producto.precio }}</p>
+
+      <p>Stock: {{ producto.stock }}</p>
+
+    </div>
+
+  } @empty {
+
+    <p>No existen productos registrados.</p>
+
+  }
+
+}
