@@ -1,5 +1,10 @@
-
 <h2>Productos desde FastAPI</h2>
+
+<p>
+  <a routerLink="/productos-api/nuevo">
+    + Registrar producto en la base de datos
+  </a>
+</p>
 
 <p>Total de productos: {{ productos().length }}</p>
 
@@ -24,6 +29,27 @@
       <p>Precio: ${{ producto.precio }}</p>
 
       <p>Stock: {{ producto.stock }}</p>
+
+      <div class="acciones">
+
+        <button
+          type="button"
+          (click)="editar(producto.id)"
+          [disabled]="eliminando() !== null"
+        >
+          Editar
+        </button>
+
+        <button
+          type="button"
+          class="boton-eliminar"
+          (click)="eliminar(producto.id)"
+          [disabled]="eliminando() !== null"
+        >
+          {{ eliminando() === producto.id ? 'Eliminando...' : 'Eliminar' }}
+        </button>
+
+      </div>
 
     </div>
 

@@ -24,6 +24,6 @@
         <input type="number" step="1" formControlName="stock" />
     </label>
     
-    <button type="submit" [disabled]="formulario.invalid || !!error">Guardar</button>
-    <a routerLink="/productos">Cancelar</a>
+    <button type="submit" [disabled]="formulario.invalid || guardando() || !!error"> {{ guardando() ? 'Guardando...' : 'Guardar' }}</button>
+    <a [routerLink]="esApi ? '/productos-api' : '/productos'">Cancelar</a>
 </form>

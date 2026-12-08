@@ -13,5 +13,7 @@ export const routes: Routes = [
     { path: 'productos/editar/:id', component: ProductoFormulario },
     { path: 'productos/:id', component: ProductoDetalle },
     { path: 'productos-api', component: ProductosApi },
+    { path: 'productos-api/nuevo', component: ProductoFormulario },
+    { path: 'productos-api/editar/:id', component: ProductoFormulario },
     { path: '**', redirectTo: '' }
 ];
